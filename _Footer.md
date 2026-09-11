@@ -1,0 +1,1 @@
+_Creado por John Doe (jj) — hola-mundo© 2026_ 
